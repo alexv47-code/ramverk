@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ramverk.cc — Steel Bicycle Frame Repair, Stockholm</title>
+  <meta name="description" content="Steel bicycle frame repair and brazing in Stockholm." />
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      height: 100%;
+      width: 100%;
+      background-color: #111;
+      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .hero {
+      position: relative;
+      height: 100dvh;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      background-image: url("bg.jpg");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+
+    /* Subtle dark wash so the link stays crisp over bright areas of the steel tube */
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.28);
+    }
+
+    .brand-link {
+      position: relative;
+      z-index: 1;
+      display: inline-block;
+      padding: 0.55em 1.1em;
+      background-color: #000000;
+      color: #ffffff;
+      text-decoration: none;
+      font-size: clamp(1.35rem, 4vw, 2.25rem);
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      line-height: 1;
+      transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+    }
+
+    .brand-link:hover,
+    .brand-link:focus-visible {
+      background-color: #e62b1e;
+      color: #ffffff;
+      transform: translateY(-1px);
+      outline: none;
+    }
+  </style>
+</head>
+<body>
+  <main class="hero">
+    <a
+      class="brand-link"
+      href="https://www.instagram.com/ramverk.cc/"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="ramverk.cc on Instagram"
+    >
+      ramverk.cc
+    </a>
+  </main>
+</body>
+</html>
